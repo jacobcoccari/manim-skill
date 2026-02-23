@@ -104,7 +104,7 @@ The training data contains both APIs. NEVER use ManimGL patterns. Specific pitfa
 
 When a render fails, diagnose the error:
 
-- **`LaTeX Error` or `MathTex` compilation failure**: Check for unescaped special characters. Use raw strings (`r"..."`). Escape `%` as `\%` in LaTeX. Ensure `$` is not used (MathTex is already in math mode).
+- **`LaTeX Error` or `MathTex` compilation failure**: Check for unescaped special characters. Use raw strings (`r"..."`). Escape `%` as `\%` in LaTeX. Ensure `$` is not used (MathTex is already in math mode). **Important**: `\frac{}{}` with nested braces often breaks Manim's LaTeX parser. Use `{numerator \over denominator}` instead of `\frac{numerator}{denominator}` for reliable rendering.
 - **`AttributeError: module 'manim' has no attribute`**: You used a ManimGL name. Check the pitfalls table above and `references/manim-api.md`.
 - **`TypeError` in animation**: Wrong argument count or type. Check if you passed a mobject where an animation was expected, or vice versa.
 - **`ValueError` in Axes**: Check that `x_range`/`y_range` have valid `[min, max, step]` — step must be positive and `max > min`.
