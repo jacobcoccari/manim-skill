@@ -124,5 +124,8 @@ For complex scenes, consult these files for accurate API usage:
   - `03_graph_plotting.py` — Axes, plot, ValueTracker, always_redraw
   - `04_transforms.py` — Transform types, equation morphing
   - `05_updaters_dynamic.py` — Dynamic scenes with updaters
+  - `06_3d_surface.py` — ThreeDScene, Surface, camera rotation, fixed-in-frame labels
+  - `07_multi_object.py` — Programmatic object creation, coordinated multi-object animation
+  - `08_annotated_diagram.py` — Arrows, Brace, SurroundingRectangle, flowchart-style layouts
 
 Always prefer reading examples before generating complex scenes. Match the patterns you see there.
