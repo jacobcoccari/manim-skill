@@ -79,7 +79,7 @@ cd ./manim_output && manim render <quality_flag> <format_flags> --media_dir ./me
 ```
 
 - Capture both stdout and stderr.
-- On success: manim prints `File ready at <path>`. Report this path to the user.
+- On success: manim prints `File ready at <path>`. Extract that path and run `open <path>` to automatically open the output file for the user. Report the path as well.
 - On failure: read the error, diagnose, fix the Python file, and re-render. Allow up to 2 retry attempts.
 
 ## ManimCE vs ManimGL — Critical Differences
